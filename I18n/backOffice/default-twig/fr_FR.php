@@ -4,7 +4,7 @@ return [
     'Chronopost Tax Rule configuration' => 'Configuration des Règles de taxes Chronopost',
     'Tax Rule' => 'Règles de taxes',
     'Weight up to ... kg' => 'Poids jusqu\'à ... kg',
-    'Untaxed Price up to ... %symbol' => 'Prix hors taxe jusqu\'à ... %symbol',
+    'Price up to ... %symbol (tax included)' => 'Prix jusqu\'à ... %symbol (TTC)',
     'Price (%symbol)' => 'Prix (%symbol)',
     'Actions' => 'Actions',
     'Activate free shipping from (€) :' => 'Activer la livraison gratuite à partir de (€) :',
